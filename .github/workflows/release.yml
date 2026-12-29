@@ -14,8 +14,8 @@ jobs:
     timeout-minutes: 15
     env:
       RELEASE_TAG: ${{ github.ref_name }}
-      CORE_VERSION: 2.7.0
-      CORE_SHA256: f2e8a306d21cceadb253c55854b4b96b3b60c623db79bac8471019225746d6b2
+      CORE_VERSION: 2.7.2
+      CORE_SHA256: 7e63946dc879f551846a6d9bce3b9b6f31a0f0e311aee38aba213004510aa69d
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
